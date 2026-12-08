@@ -1,0 +1,679 @@
+Windows Health Check Report
+Report run on: 12/08/2026 19:41:57
+Computer Name: PI-TaylorPhilli
+
+Services
+========
+
+ Status Name                                     DisplayName
+ ------ ----                                     -----------
+Running ADWS                                     Active Directory Web Services
+Stopped ALG                                      Application Layer Gateway Service
+Stopped AppIDSvc                                 Application Identity
+Running Appinfo                                  Application Information
+Stopped AppMgmt                                  Application Management
+Stopped AppReadiness                             App Readiness
+Stopped AppVClient                               Microsoft App-V Client
+Stopped AppXSvc                                  AppX Deployment Service (AppXSVC)
+Running AudioEndpointBuilder                     Windows Audio Endpoint Builder
+Running Audiosrv                                 Windows Audio
+Stopped AxInstSV                                 ActiveX Installer (AxInstSV)
+Stopped BDESVC                                   BitLocker Drive Encryption Service
+Running BFE                                      Base Filtering Engine
+Stopped BITS                                     Background Intelligent Transfer Service
+Stopped BluetoothUserService_a6ee9               Bluetooth User Support Service_a6ee9
+Running BrokerInfrastructure                     Background Tasks Infrastructure Service
+Stopped BTAGService                              Bluetooth Audio Gateway Service
+Stopped BthAvctpSvc                              AVCTP service
+Stopped bthserv                                  Bluetooth Support Service
+Running camsvc                                   Capability Access Manager Service
+Stopped CaptureService_a6ee9                     CaptureService_a6ee9
+Running cbdhsvc_a6ee9                            Clipboard User Service_a6ee9
+Running CDPSvc                                   Connected Devices Platform Service
+Running CDPUserSvc_a6ee9                         Connected Devices Platform User Service_a6ee9
+Running CertPropSvc                              Certificate Propagation
+Stopped ClipSVC                                  Client License Service (ClipSVC)
+Stopped CloudBackupRestoreSvc_a6ee9              Cloud Backup and Restore Service_a6ee9
+Stopped COMSysApp                                COM+ System Application
+Stopped ConsentUxUserSvc_a6ee9                   ConsentUX User Service_a6ee9
+Running CoreMessagingRegistrar                   CoreMessaging
+Stopped CredentialEnrollmentManagerUserSvc_a6ee9 CredentialEnrollmentManagerUserSvc_a6ee9
+Running CryptSvc                                 Cryptographic Services
+Stopped CscService                               Offline Files
+Running DcomLaunch                               DCOM Server Process Launcher
+Stopped dcsvc                                    Declared Configuration(DC) service
+Stopped defragsvc                                Optimize drives
+Stopped DeviceAssociationBrokerSvc_a6ee9         DeviceAssociationBroker_a6ee9
+Stopped DeviceAssociationService                 Device Association Service
+Stopped DeviceInstall                            Device Install Service
+Stopped DevicePickerUserSvc_a6ee9                DevicePicker_a6ee9
+Stopped DevicesFlowUserSvc_a6ee9                 DevicesFlow_a6ee9
+Stopped DevQueryBroker                           DevQuery Background Discovery Broker
+Running Dfs                                      DFS Namespace
+Running DFSR                                     DFS Replication
+Running Dhcp                                     DHCP Client
+Running DiagTrack                                Connected User Experiences and Telemetry
+Running DispBrokerDesktopSvc                     Display Policy Service
+Stopped DisplayEnhancementService                Display Enhancement Service
+Stopped DmEnrollmentSvc                          Device Management Enrollment Service
+Stopped dmwappushservice                         Device Management Wireless Application Protocol (WAP) Push message Routing Service
+Running DNS                                      DNS Server
+Running Dnscache                                 DNS Client
+Stopped DoSvc                                    Delivery Optimization
+Stopped dot3svc                                  Wired AutoConfig
+Running DPS                                      Diagnostic Policy Service
+Stopped DsmSvc                                   Device Setup Manager
+Stopped DsRoleSvc                                DS Role Server
+Running DsSvc                                    Data Sharing Service
+Stopped EapHost                                  Extensible Authentication Protocol
+Stopped edgeupdate                               Microsoft Edge Update Service (edgeupdate)
+Stopped edgeupdatem                              Microsoft Edge Update Service (edgeupdatem)
+Stopped EFS                                      Encrypting File System (EFS)
+Stopped embeddedmode                             Embedded Mode
+Stopped EntAppSvc                                Enterprise App Management Service
+Running EventLog                                 Windows Event Log
+Running EventSystem                              COM+ Event System
+Stopped fdPHost                                  Function Discovery Provider Host
+Stopped FDResPub                                 Function Discovery Resource Publication
+Running FontCache                                Windows Font Cache Service
+Stopped FrameServer                              Windows Camera Frame Server
+Stopped FrameServerMonitor                       Windows Camera Frame Server Monitor
+Stopped GameInputSvc                             GameInput Service
+Running gpsvc                                    Group Policy Client
+Stopped GraphicsPerfSvc                          GraphicsPerfSvc
+Stopped hidserv                                  Human Interface Device Service
+Stopped hpatchmon                                Hotpatch Monitoring Service
+Stopped HvHost                                   HV Host Service
+Stopped IKEEXT                                   IKE and AuthIP IPsec Keying Modules
+Running InstallService                           Microsoft Store Install Service
+Stopped InventorySvc                             Inventory and Compatibility Appraisal service
+Running iphlpsvc                                 IP Helper
+Running IsmServ                                  Intersite Messaging
+Running Kdc                                      Kerberos Key Distribution Center
+Stopped KdsSvc                                   Microsoft Key Distribution Service
+Running KeyIso                                   CNG Key Isolation
+Stopped KPSSVC                                   KDC Proxy Server service (KPS)
+Stopped KtmRm                                    KtmRm for Distributed Transaction Coordinator
+Running LanmanServer                             Server
+Running LanmanWorkstation                        Workstation
+Running lfsvc                                    Geolocation Service
+Running LicenseManager                           Windows License Manager Service
+Stopped lltdsvc                                  Link-Layer Topology Discovery Mapper
+Running lmhosts                                  TCP/IP NetBIOS Helper
+Stopped LocalKdc                                 Kerberos Local Key Distribution Center
+Running LSM                                      Local Session Manager
+Stopped LxpSvc                                   Language Experience Service
+Stopped MapsBroker                               Downloaded Maps Manager
+Stopped McpManagementService                     McpManagementService
+Running MDCoreSvc                                Microsoft Defender Core Service
+Stopped MicrosoftEdgeElevationService            Microsoft Edge Elevation Service (MicrosoftEdgeElevationService)
+Running mpssvc                                   Windows Defender Firewall
+Running MSDTC                                    Distributed Transaction Coordinator
+Stopped MSiSCSI                                  Microsoft iSCSI Initiator Service
+Stopped msiserver                                Windows Installer
+Stopped NaturalAuthentication                    Natural Authentication
+Stopped NcaSvc                                   Network Connectivity Assistant
+Running NcbService                               Network Connection Broker
+Running Netlogon                                 Netlogon
+Stopped Netman                                   Network Connections
+Running netprofm                                 Network List Service
+Stopped NetSetupSvc                              Network Setup Service
+Stopped NetTcpPortSharing                        Net.Tcp Port Sharing Service
+Stopped NgcCtnrSvc                               Microsoft Passport Container
+Stopped NgcSvc                                   Microsoft Passport
+Stopped NlaSvc                                   Network Location Awareness
+Stopped NPSMSvc_a6ee9                            Now Playing Session Manager Service_a6ee9
+Running nsi                                      Network Store Interface Service
+Running NTDS                                     Active Directory Domain Services
+Stopped NtFrs                                    File Replication
+Running OneSyncSvc_a6ee9                         Sync Host_a6ee9
+Stopped P9RdrService_a6ee9                       P9RdrService_a6ee9
+Running PcaSvc                                   Program Compatibility Assistant Service
+Stopped PerfHost                                 Performance Counter DLL Host
+Stopped PimIndexMaintenanceSvc_a6ee9             Contact Data_a6ee9
+Running pla                                      Performance Logs & Alerts
+Running PlugPlay                                 Plug and Play
+Stopped PolicyAgent                              IPsec Policy Agent
+Running Power                                    Power
+Stopped PrintDeviceConfigurationService          Print Device Configuration Service
+Stopped PrintNotify                              Printer Extensions and Notifications
+Stopped PrintScanBrokerService                   PrintScanBrokerService
+Stopped PrintWorkflowUserSvc_a6ee9               PrintWorkflow_a6ee9
+Running ProfSvc                                  User Profile Service
+Stopped PushToInstall                            Windows PushToInstall Service
+Stopped QWAVE                                    Quality Windows Audio Video Experience
+Stopped RasAuto                                  Remote Access Auto Connection Manager
+Stopped RasMan                                   Remote Access Connection Manager
+Running RdAgent                                  RdAgent
+Stopped refsdedupsvc                             ReFS Dedup Service
+Stopped RemoteAccess                             Routing and Remote Access
+Stopped RemoteRegistry                           Remote Registry
+Running RmSvc                                    Radio Management Service
+Running RpcEptMapper                             RPC Endpoint Mapper
+Stopped RpcLocator                               Remote Procedure Call (RPC) Locator
+Running RpcSs                                    Remote Procedure Call (RPC)
+Stopped RSoPProv                                 Resultant Set of Policy Provider
+Running sacsvr                                   Special Administration Console Helper
+Running SamSs                                    Security Accounts Manager
+Stopped SCardSvr                                 Smart Card
+Running ScDeviceEnum                             Smart Card Device Enumeration Service
+Running Schedule                                 Task Scheduler
+Stopped SCPolicySvc                              Smart Card Removal Policy
+Stopped seclogon                                 Secondary Logon
+Running SecurityHealthService                    Windows Security Service
+Stopped SEMgrSvc                                 Payments and NFC/SE Manager
+Running SENS                                     System Event Notification Service
+Stopped Sense                                    Windows Defender Advanced Threat Protection Service
+Stopped SensorDataService                        Sensor Data Service
+Stopped SensorService                            Sensor Service
+Stopped SensrSvc                                 Sensor Monitoring Service
+Running SessionEnv                               Remote Desktop Configuration
+Stopped SharedAccess                             Internet Connection Sharing (ICS)
+Running ShellHWDetection                         Shell Hardware Detection
+Stopped shpamsvc                                 Shared PC Account Manager
+Stopped smphost                                  Microsoft Storage Spaces SMP
+Stopped SNMPTrap                                 SNMP Trap
+Running Spooler                                  Print Spooler
+Stopped sppsvc                                   Software Protection
+Stopped SSDPSRV                                  SSDP Discovery
+Stopped ssh-agent                                OpenSSH Authentication Agent
+Running sshd                                     OpenSSH SSH Server
+Stopped SstpSvc                                  Secure Socket Tunneling Protocol Service
+Running StateRepository                          State Repository Service
+Stopped StiSvc                                   Windows Image Acquisition (WIA)
+Running StorSvc                                  Storage Service
+Stopped svsvc                                    Spot Verifier
+Stopped swprv                                    Microsoft Software Shadow Copy Provider
+Running SysMain                                  SysMain
+Running SystemEventsBroker                       System Events Broker
+Stopped tapisrv                                  Telephony
+Running TermService                              Remote Desktop Services
+Running TextInputManagementService               Text Input Management Service
+Running Themes                                   Themes
+Stopped TieringEngineService                     Storage Tiers Management
+Running TimeBrokerSvc                            Time Broker
+Running TokenBroker                              Web Account Manager
+Stopped TrkWks                                   Distributed Link Tracking Client
+Stopped TrustedInstaller                         Windows Modules Installer
+Stopped tzautoupdate                             Auto Time Zone Updater
+Running UALSVC                                   User Access Logging Service
+Running UdkUserSvc_a6ee9                         Udk User Service_a6ee9
+Stopped UevAgentService                          User Experience Virtualization Service
+Running UmRdpService                             Remote Desktop Services UserMode Port Redirector
+Stopped UnistoreSvc_a6ee9                        User Data Storage_a6ee9
+Stopped upnphost                                 UPnP Device Host
+Stopped UserDataSvc_a6ee9                        User Data Access_a6ee9
+Running UserManager                              User Manager
+Running UsoSvc                                   Update Orchestrator Service
+Running VaultSvc                                 Credential Manager
+Running vds                                      Virtual Disk
+Stopped vmicguestinterface                       Hyper-V Guest Service Interface
+Running vmicheartbeat                            Hyper-V Heartbeat Service
+Running vmickvpexchange                          Hyper-V Data Exchange Service
+Stopped vmicrdv                                  Hyper-V Remote Desktop Virtualization Service
+Running vmicshutdown                             Hyper-V Guest Shutdown Service
+Running vmictimesync                             Hyper-V Time Synchronization Service
+Stopped vmicvmsession                            Hyper-V PowerShell Direct Service
+Stopped vmicvss                                  Hyper-V Volume Shadow Copy Requestor
+Stopped VSS                                      Volume Shadow Copy
+Running W32Time                                  Windows Time
+Stopped WaaSMedicSvc                             WaaSMedicSvc
+Stopped WalletService                            WalletService
+Stopped WarpJITSvc                               Warp JIT Service
+Stopped WbioSrvc                                 Windows Biometric Service
+Running Wcmsvc                                   Windows Connection Manager
+Stopped wcncsvc                                  Windows Connect Now - Config Registrar
+Stopped WdiServiceHost                           Diagnostic Service Host
+Stopped WdiSystemHost                            Diagnostic System Host
+Running WdNisSvc                                 Microsoft Defender Antivirus Network Inspection Service
+Stopped Wecsvc                                   Windows Event Collector
+Stopped WEPHOSTSVC                               Windows Encryption Provider Host Service
+Stopped wercplsupport                            Problem Reports Control Panel Support
+Stopped WerSvc                                   Windows Error Reporting Service
+Stopped WFDSConMgrSvc                            Wi-Fi Direct Services Connection Manager Service
+Stopped WiaRpc                                   Still Image Acquisition Events
+Running WinDefend                                Microsoft Defender Antivirus Service
+Running WindowsAzureGuestAgent                   Windows Azure Guest Agent
+Running WinHttpAutoProxySvc                      WinHTTP Web Proxy Auto-Discovery Service
+Running Winmgmt                                  Windows Management Instrumentation
+Running WinRM                                    Windows Remote Management (WS-Management)
+Stopped wisvc                                    Windows Insider Service
+Stopped WlanSvc                                  WLAN AutoConfig
+Stopped wlidsvc                                  Microsoft Account Sign-in Assistant
+Stopped WManSvc                                  Windows Management Service
+Stopped wmiApSrv                                 WMI Performance Adapter
+Stopped WMPNetworkSvc                            Windows Media Player Network Sharing Service
+Stopped workfolderssvc                           Work Folders
+Stopped WPDBusEnum                               Portable Device Enumerator Service
+Running WpnService                               Windows Push Notifications System Service
+Running WpnUserService_a6ee9                     Windows Push Notifications User Service_a6ee9
+Running WSAIFabricSvc                            WSAIFabricSvc
+Stopped WSearch                                  Windows Search
+Stopped wuauserv                                 Windows Update
+Stopped XblAuthManager                           Xbox Live Auth Manager
+Stopped ZTHELPER                                 ZTDNS Helper service
+
+
+
+Processes (Sorted by CPU)
+==========================
+
+ProcessName                             CPU WorkingSet64
+-----------                             --- ------------
+MsMpEng                               89.31    363630592
+System                                67.52       167936
+Code                                  57.53    506552320
+Code                                  25.33    187908096
+Code                                  14.58    406900736
+Code                                  12.73    165203968
+svchost                               11.03     19656704
+lsass                                  8.64     81354752
+dwm                                    7.78    147107840
+dfsrs                                  7.55     31657984
+svchost                                7.05     65556480
+svchost                                7.02     23326720
+services                               6.77     17862656
+svchost                                6.22     17539072
+svchost                                6.02     16809984
+taskhostw                              6.00     77488128
+pwsh                                   5.75    160456704
+explorer                               5.28    229904384
+WindowsAzureGuestAgent                 4.98     78356480
+svchost                                4.47     25505792
+svchost                                4.17     64917504
+Code                                   3.34    140435456
+svchost                                2.97     30253056
+svchost                                2.81     20045824
+WaAppAgent                             2.61     87900160
+svchost                                2.36     22286336
+svchost                                2.25     23629824
+Code                                   2.03    189931520
+ServerManager                          1.94     85401600
+Code                                   1.84    139337728
+dwm                                    1.73     48324608
+Registry                               1.70     39100416
+sihost                                 1.61     42070016
+StartMenuExperienceHost                1.48    131436544
+svchost                                1.42     27963392
+svchost                                1.16     14696448
+svchost                                1.14     25583616
+WUDFHost                               1.12     55431168
+Code                                   1.08    113811456
+svchost                                1.08     15024128
+RuntimeBroker                          0.91     43171840
+svchost                                0.89     24387584
+LogonUI                                0.84     64352256
+Microsoft.ActiveDirectory.WebServices  0.77     64847872
+SearchHost                             0.73    107220992
+copilot-runtime                        0.73     79081472
+svchost                                0.73     24522752
+svchost                                0.72     25456640
+svchost                                0.62     13312000
+csrss                                  0.61      8286208
+Code                                   0.59     53219328
+svchost                                0.59     42860544
+rdpclip                                0.56     15364096
+dns                                    0.56    135229440
+svchost                                0.48     13819904
+csrss                                  0.44      7811072
+svchost                                0.41     18497536
+svchost                                0.41     16859136
+MpDefenderCoreService                  0.41     30040064
+SecurityHealthService                  0.38     22872064
+svchost                                0.34      8675328
+svchost                                0.33     10477568
+svchost                                0.30     16207872
+svchost                                0.28      8867840
+svchost                                0.25     19533824
+Code                                   0.22    118009856
+svchost                                0.22     19578880
+svchost                                0.22     10428416
+spoolsv                                0.19     23785472
+svchost                                0.19     21139456
+ShellExperienceHost                    0.19     72794112
+svchost                                0.19     27598848
+svchost                                0.19     15941632
+csrss                                  0.17      7262208
+ctfmon                                 0.17     28463104
+svchost                                0.16     10739712
+svchost                                0.14     13058048
+Code                                   0.14    113704960
+winlogon                               0.14     13414400
+svchost                                0.12     11063296
+msdtc                                  0.12     14704640
+svchost                                0.12     19664896
+ShellHost                              0.12     43511808
+svchost                                0.12     17215488
+svchost                                0.12     10534912
+svchost                                0.12      8458240
+svchost                                0.11     13864960
+RuntimeBroker                          0.11     24645632
+taskhostw                              0.11     18579456
+svchost                                0.11     14569472
+svchost                                0.11      8126464
+svchost                                0.09     23789568
+svchost                                0.09     15556608
+svchost                                0.09      9773056
+vds                                    0.09     15142912
+NisSrv                                 0.09     13283328
+wininit                                0.08     10510336
+svchost                                0.08     17076224
+svchost                                0.08     11866112
+svchost                                0.08     12075008
+svchost                                0.06     24133632
+svchost                                0.06      9633792
+svchost                                0.06     16986112
+winlogon                               0.06     14585856
+AggregatorHost                         0.06      8417280
+svchost                                0.06     13275136
+AzureArcSysTray                        0.06     10641408
+smss                                   0.05      1769472
+Code                                   0.05     35799040
+MicrosoftEdgeUpdate                    0.05      5181440
+OpenConsole                            0.05     12091392
+svchost                                0.05     16941056
+svchost                                0.05     11460608
+svchost                                0.05     15990784
+svchost                                0.05     14778368
+svchost                                0.05     16842752
+svchost                                0.05      9420800
+svchost                                0.03      9486336
+svchost                                0.03     14520320
+svchost                                0.03     10162176
+dfssvc                                 0.03     11485184
+svchost                                0.03     10727424
+fontdrvhost                            0.02      6266880
+svchost                                0.02     11452416
+svchost                                0.02      9801728
+svchost                                0.02      8880128
+svchost                                0.02     11280384
+svchost                                0.02      8339456
+sshd                                   0.02     10018816
+conhost                                0.02      7938048
+conhost                                0.00      6885376
+WaSecAgentProv                         0.00      5423104
+svchost                                0.00      7471104
+DefenderSessionHelper                  0.00      6094848
+fontdrvhost                            0.00      5464064
+fontdrvhost                            0.00      5566464
+ismserv                                0.00      8560640
+svchost                                0.00     10530816
+DefenderAiPlatformHost                 0.00      7507968
+Idle                                                8192
+
+
+
+Recent System Errors
+=====================
+
+TimeCreated  : 12/8/2026 6:46:42 PM
+Id           : 5774
+ProviderName : NETLOGON
+Message      : The dynamic registration of the DNS record 'taylor.local. 600 IN A 172.16.0.4' failed on the following DNS server:  
+               
+               DNS server IP address: :: 
+               Returned Response Code (RCODE): 0 
+               Returned Status Code: 0  
+               
+               For computers and users to locate this domain controller, this record must be registered in DNS.  
+               
+               USER ACTION  
+               Determine what might have caused this failure, resolve the problem, and initiate registration of the DNS records by the domain controller. To determine what might have caused this 
+               failure, run DCDiag.exe. To learn more about DCDiag.exe, see Help and Support Center. To initiate registration of the DNS records by this domain controller, run 'nltest.exe /dsregdns' 
+               from the command prompt on the domain controller or restart Net Logon service. 
+                 Or, you can manually add this record to DNS, but it is not recommended.  
+               
+               ADDITIONAL DATA 
+               Error Value: Bad DNS packet.
+
+TimeCreated  : 12/8/2026 6:46:41 PM
+Id           : 16651
+ProviderName : Microsoft-Windows-Directory-Services-SAM
+Message      : The request for a new account-identifier pool failed. The operation will be retried until the request succeeds. The error is 
+                " The role owner attribute could not be read.
+                "
+
+TimeCreated  : 12/8/2026 6:46:05 PM
+Id           : 1040
+ProviderName : Microsoft-Windows-TPM-WMI
+Message      : Pre-attestation health checks confirm a critical component has failed, and the device is not expected to pass attestation.
+                Please see C:\Windows\Logs\MeasuredBoot\0000000013-0000000000.json for detailed information on what checks were made.
+
+TimeCreated  : 12/8/2026 6:45:51 PM
+Id           : 51
+ProviderName : Microsoft-Windows-Hyper-V-Netvsc
+Message      : Failed NetVsc VF association with VfSerialNumber (0) FailureReason (Unknown.) Status (The object was not found.)
+
+TimeCreated  : 11/25/2026 5:13:54 AM
+Id           : 16651
+ProviderName : Microsoft-Windows-Directory-Services-SAM
+Message      : The request for a new account-identifier pool failed. The operation will be retried until the request succeeds. The error is 
+                " The role owner attribute could not be read.
+                "
+
+
+
+Recent System Warnings
+=======================
+
+TimeCreated  : 12/8/2026 6:52:54 PM
+Id           : 5781
+ProviderName : NETLOGON
+Message      : Dynamic registration or deletion of one or more DNS records associated with DNS domain 'taylor.local.' failed.  These records are used by other computers to locate this server as a 
+               domain controller (if the specified domain is an Active Directory domain) or as an LDAP server (if the specified domain is an application partition).  
+               
+               Possible causes of failure include:  
+               - TCP/IP properties of the network connections of this computer contain wrong IP address(es) of the preferred and alternate DNS servers 
+               - Specified preferred and alternate DNS servers are not running 
+               - DNS server(s) primary for the records to be registered is not running 
+               - Preferred or alternate DNS servers are configured with wrong root hints 
+               - Parent DNS zone contains incorrect delegation to the child zone authoritative for the DNS records that failed registration  
+               
+               USER ACTION  
+               Fix possible misconfiguration(s) specified above and initiate registration or deletion of the DNS records by running 'nltest.exe /dsregdns' from the command prompt on the domain 
+               controller or by restarting Net Logon service on the domain controller.
+
+TimeCreated  : 12/8/2026 6:46:53 PM
+Id           : 10016
+ProviderName : Microsoft-Windows-DistributedCOM
+Message      : The application-specific permission settings do not grant Local Activation permission for the COM Server application with CLSID 
+               {9EA82395-E31B-41CA-8DF7-EC1CEE7194DF}
+                and APPID 
+               {2ED83BAA-B2FD-43B1-99BF-E6149C622692}
+                to the user NT AUTHORITY\NETWORK SERVICE SID (S-1-5-20) from address LocalHost (Using LRPC) running in the application container Unavailable SID (Unavailable). This security 
+               permission can be modified using the Component Services administrative tool.
+
+TimeCreated  : 12/8/2026 6:46:48 PM
+Id           : 144
+ProviderName : Microsoft-Windows-Time-Service
+Message      : The time service has stopped advertising as a good time source.
+
+TimeCreated  : 12/8/2026 6:46:46 PM
+Id           : 6038
+ProviderName : LsaSrv
+Message      : Microsoft Windows Server has detected that NTLM authentication is presently being used between clients and this server. This event occurs once per boot of the server on the first time 
+               a client uses NTLM with this server.
+                
+               NTLM is a weaker authentication mechanism. Please check:
+                
+                     Which applications are using NTLM authentication?
+                     Are there configuration issues preventing the use of stronger authentication such as Kerberos authentication?
+                     If NTLM must be supported, is Extended Protection configured?
+                
+               Details on how to complete these checks can be found at http://go.microsoft.com/fwlink/?LinkId=225699.
+
+TimeCreated  : 12/8/2026 6:46:43 PM
+Id           : 10016
+ProviderName : Microsoft-Windows-DistributedCOM
+Message      : The application-specific permission settings do not grant Local Activation permission for the COM Server application with CLSID 
+               {9EA82395-E31B-41CA-8DF7-EC1CEE7194DF}
+                and APPID 
+               {2ED83BAA-B2FD-43B1-99BF-E6149C622692}
+                to the user NT AUTHORITY\NETWORK SERVICE SID (S-1-5-20) from address LocalHost (Using LRPC) running in the application container Unavailable SID (Unavailable). This security 
+               permission can be modified using the Component Services administrative tool.
+
+
+
+Scheduled Tasks (Ready)
+=========================
+
+TaskName                                                                 State
+--------                                                                 -----
+MicrosoftEdgeUpdateTaskMachineCore{D18D0DF7-2CFA-4B6A-9248-77F8C1449060} Ready
+MicrosoftEdgeUpdateTaskMachineUA{D4108DD9-CF0B-4212-98DE-2D8DA1798F60}   Ready
+.NET Framework NGEN v4.0.30319                                           Ready
+.NET Framework NGEN v4.0.30319 64                                        Ready
+RecoverabilityToastTask                                                  Ready
+AD RMS Rights Policy Template Management (Manual)                        Ready
+EDP Policy Manager                                                       Ready
+MareBackup                                                               Ready
+Microsoft Compatibility Appraiser Exp                                    Ready
+PcaPatchDbTask                                                           Ready
+SdbinstMergeDbTask                                                       Ready
+StartupAppTask                                                           Ready
+appuriverifierdaily                                                      Ready
+appuriverifierinstall                                                    Ready
+CleanupTemporaryState                                                    Ready
+DsSvcCleanup                                                             Ready
+Proxy                                                                    Ready
+BitLocker Encrypt All Drives                                             Ready
+BitLocker MDM policy Refresh                                             Ready
+UninstallDeviceTask                                                      Ready
+BgTaskRegistrationMaintenanceTask                                        Ready
+maintenancetasks                                                         Ready
+AikCertEnrollTask                                                        Ready
+CryptoPolicyTask                                                         Ready
+KeyPreGenTask                                                            Ready
+SystemTask                                                               Ready
+UserTask                                                                 Ready
+UserTask-Roam                                                            Ready
+ProactiveScan                                                            Ready
+SyspartRepair                                                            Ready
+CreateObjectTask                                                         Ready
+Backup                                                                   Ready
+Restore                                                                  Ready
+Consolidator                                                             Ready
+UsbCeip                                                                  Ready
+Data Integrity Check And Scan                                            Ready
+Data Integrity Scan                                                      Ready
+Data Integrity Scan for Crash Recovery                                   Ready
+ScheduledDefrag                                                          Ready
+Device                                                                   Ready
+Device User                                                              Ready
+Metadata Refresh                                                         Ready
+HandleCommand                                                            Ready
+HandleWnsCommand                                                         Ready
+IntegrityCheck                                                           Ready
+LocateCommandUserSession                                                 Ready
+RegisterDeviceAccountChange                                              Ready
+RegisterDevicePolicyChange                                               Ready
+RegisterDeviceProtectionStateChanged                                     Ready
+RegisterDeviceSettingChange                                              Ready
+RegisterUserDevice                                                       Ready
+Scheduled                                                                Ready
+UnexpectedCodepath                                                       Ready
+DirectXDatabaseUpdater                                                   Ready
+DXGIAdapterCache                                                         Ready
+SilentCleanup                                                            Ready
+Microsoft-Windows-DiskDiagnosticDataCollector                            Ready
+Diagnostics                                                              Ready
+StorageSense                                                             Ready
+EDP App Launch Task                                                      Ready
+EDP Auth Task                                                            Ready
+EDP Inaccessible Credentials Task                                        Ready
+StorageCardEncryption Task                                               Ready
+ExploitGuard MDM policy Refresh                                          Ready
+GovernedFeatureUsageProcessing                                           Ready
+ReconcileConfigs                                                         Ready
+ReconcileFeatures                                                        Ready
+UsageDataFlushing                                                        Ready
+UsageDataReceiver                                                        Ready
+UsageDataReporting                                                       Ready
+RefreshCache                                                             Ready
+Monitoring                                                               Ready
+InputSettingsRestoreDataAvailable                                        Ready
+LocalUserSyncDataAvailable                                               Ready
+MouseSyncDataAvailable                                                   Ready
+PenSyncDataAvailable                                                     Ready
+RemoteMouseSyncDataAvailable                                             Ready
+RemotePenSyncDataAvailable                                               Ready
+RemoteTouchpadSyncDataAvailable                                          Ready
+syncpensettings                                                          Ready
+TouchpadSyncDataAvailable                                                Ready
+RestoreDevice                                                            Ready
+ScanForUpdates                                                           Ready
+ScanForUpdatesAsUser                                                     Ready
+SmartRetry                                                               Ready
+Synchronize Language Settings                                            Ready
+La57Cleanup                                                              Ready
+Installation                                                             Ready
+ReconcileLanguageResources                                               Ready
+TempSignedLicenseExchange                                                Ready
+WindowsActionDialog                                                      Ready
+WinSAT                                                                   Ready
+Cellular                                                                 Ready
+Logon                                                                    Ready
+LPRemove                                                                 Ready
+NcsiIdentifyUserProxies                                                  Ready
+PCR Prediction Framework Firmware Update Task                            Ready
+Secure-Boot-Update                                                       Ready
+Sqm-Tasks                                                                Ready
+Device Install Group Policy                                              Ready
+Device Install Reboot Required                                           Ready
+Sysprep Generalize Drivers                                               Ready
+AnalyzeSystem                                                            Ready
+PrinterCleanupTask                                                       Ready
+LoginCheck                                                               Ready
+Registration                                                             Ready
+MobilityManager                                                          Ready
+VerifyWinRE                                                              Ready
+Initialization                                                           Ready
+RegIdleBackup                                                            Ready
+CleanupOldPerfLogs                                                       Ready
+ServerManager                                                            Ready
+StartComponentCleanup                                                    Ready
+CreateObjectTask                                                         Ready
+IndexerAutomaticMaintenance                                              Ready
+UpdateUserPictureTask                                                    Ready
+UpdateUserPictureTaskContained                                           Ready
+Configuration                                                            Ready
+SvcRestartTask                                                           Ready
+SpaceAgentTask                                                           Ready
+SpaceManagerTask                                                         Ready
+SpeechModelDownloadTask                                                  Ready
+MaintenanceTasks                                                         Ready
+Storage Tiers Management Initialization                                  Ready
+Interactive                                                              Ready
+MsCtfMonitor                                                             Ready
+ForceSynchronizeTime                                                     Ready
+SynchronizeTime                                                          Ready
+SynchronizeTimeZone                                                      Ready
+Tpm-HASCertRetr                                                          Ready
+Tpm-Maintenance                                                          Ready
+Tpm-PreAttestationHealthCheck                                            Ready
+Report policies                                                          Ready
+Schedule Scan                                                            Ready
+Schedule Scan Static Task                                                Ready
+Schedule Wake To Work                                                    Ready
+USO_UxBroker                                                             Ready
+UUS Failover Task                                                        Ready
+UPnPHostConfig                                                           Ready
+ResolutionHost                                                           Ready
+Windows Defender Cache Maintenance                                       Ready
+Windows Defender Cleanup                                                 Ready
+Windows Defender Scheduled Scan                                          Ready
+Windows Defender Verification                                            Ready
+QueueReporting                                                           Ready
+BfeOnServiceStartTypeChange                                              Ready
+UpdateLibrary                                                            Ready
+InitialConfiguration                                                     Ready
+Calibration Loader                                                       Ready
+Refresh Group Policy Cache                                               Ready
+Scheduled Start                                                          Ready
+MoProfileManagement                                                      Ready
+Work Folders Logon Synchronization                                       Ready
+Work Folders Maintenance Work                                            Ready
+Automatic-Device-Join                                                    Ready
+OobeDiscovery                                                            Ready
+
+

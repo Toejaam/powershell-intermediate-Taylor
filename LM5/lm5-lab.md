@@ -33,3 +33,20 @@ All 15 employees were added to their correct department security groups based on
 
 All 10 employee accounts were successfully updated and verified in Active Directory.
 
+## Task 5: Verify Created and Updated Accounts
+
+- File created: lm5-user-accounts.csv
+- Exported fields: Name, Department, Enabled
+- Commands used: Get-ADUser, Select-Object, Export-Csv, Import-Csv.
+
+The CSV file was successfully created and imported to verify the account information. It includes user names, departments, and account status.
+
+## Task 6: Create a Reusable PowerShell Script
+
+- Script created: import-newemployees.ps1
+- Functions: Imports employee data, creates user accounts, and assigns department groups.
+- Commands used: Get-Content, ConvertFrom-Csv, New-ADUser, Get-ADUser, Add-ADGroupMember.
+- Errors encountered: No errors during testing.
+
+The script successfully ran on DC01. It checks whether accounts and group memberships already exist before making changes. I verified the employee accounts in Active Directory.
+
